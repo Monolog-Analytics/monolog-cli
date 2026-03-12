@@ -1,0 +1,41 @@
+{
+  "name": "monolog-cli",
+  "version": "0.1.0",
+  "description": "CLI to deploy and manage a self-hosted Monolog stack (API, ingestion, worker, Redis, ClickHouse, Mongo)",
+  "bin": {
+    "monolog": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "lint": "eslint \"src/**/*.{ts,tsx}\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "monolog",
+    "analytics",
+    "cli",
+    "self-hosted",
+    "docker",
+    "docker-compose"
+  ],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/commander": "2.12.5",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "eslint": "^9.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0"
+  }
+}

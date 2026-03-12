@@ -1,0 +1,21 @@
+monolog-cli – Use and Modification License (No Resale)
+
+Copyright (c) 2026 Monolog. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and merge the Software for any purpose other than resale,
+including use in connection with Monolog and self-hosted deployments.
+
+Restriction: You may not sell, resell, sublicense, or otherwise distribute
+the Software or any derivative work for monetary or other commercial gain.
+Distribution of unmodified or modified copies at no charge (e.g. sharing
+source code, internal use, use with Monolog) is permitted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
